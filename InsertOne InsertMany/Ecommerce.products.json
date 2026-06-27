@@ -1,0 +1,15 @@
+[{
+  "_id": {
+    "$oid": "6a3fe44c61af05cdfef313f1"
+  },
+  "name": "Wireless Mouse",
+  "price": 799,
+  "category": "Electronics",
+  "stock": 120,
+  "ratings": 4.5,
+  "tags": [
+    "computer",
+    "accessory",
+    "wireless"
+  ]
+}]
